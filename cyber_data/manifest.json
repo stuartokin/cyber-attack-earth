@@ -2,7 +2,7 @@
  "schema": 3,
  "builder": "3.20.0",
  "builder_date": "2026-11-17",
- "generated": "2026-12-15T21:44:20+00:00",
+ "generated": "2026-12-16T13:30:29+00:00",
  "run": "nightly",
  "tables": {
   "incidents": {
@@ -123,13 +123,13 @@
     }
    },
    "counts": {
-    "rwlive": 26895,
+    "rwlive": 26945,
     "cissm": 18023,
     "eurepoc_live": 1321,
     "eurepoc": 4296,
     "vcdb": 11465
    },
-   "total": 62000
+   "total": 62050
   },
   "vulns": {
    "files": {
@@ -267,11 +267,11 @@
    "cadence": "daily (recent months), weekly (full sweep)",
    "status": "ok",
    "expected": 21000,
-   "rows": 26895,
-   "refreshed": "2026-12-15T21:44:20+00:00",
-   "seconds": 8.0,
-   "change": 54,
-   "changed_at": "2026-12-15T21:44:20+00:00"
+   "rows": 26945,
+   "refreshed": "2026-12-16T13:30:29+00:00",
+   "seconds": 10.6,
+   "change": 50,
+   "changed_at": "2026-12-16T13:30:29+00:00"
   },
   {
    "id": "kev",
@@ -283,9 +283,9 @@
    "status": "ok",
    "expected": 1650,
    "rows": 1828,
-   "refreshed": "2026-12-15T21:44:20+00:00",
+   "refreshed": "2026-12-16T13:30:29+00:00",
    "seconds": 0.1,
-   "change": 2,
+   "change": 0,
    "changed_at": "2026-12-15T21:44:20+00:00"
   },
   {
@@ -298,9 +298,9 @@
    "status": "ok",
    "expected": 17000,
    "rows": 17934,
-   "refreshed": "2026-12-15T21:44:20+00:00",
-   "seconds": 1.0,
-   "change": 285,
+   "refreshed": "2026-12-16T13:30:29+00:00",
+   "seconds": 0.9,
+   "change": 0,
    "changed_at": "2026-12-15T21:44:20+00:00"
   },
   {
@@ -343,8 +343,8 @@
    "status": "ok",
    "expected": 0,
    "rows": 1321,
-   "refreshed": "2026-12-15T21:44:20+00:00",
-   "seconds": 0.6,
+   "refreshed": "2026-12-16T13:30:29+00:00",
+   "seconds": 0.7,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
   },
@@ -358,8 +358,8 @@
    "status": "ok",
    "expected": 17700,
    "rows": 18023,
-   "refreshed": "2026-12-15T21:44:20+00:00",
-   "seconds": 7.2,
+   "refreshed": "2026-12-16T13:30:29+00:00",
+   "seconds": 5.7,
    "change": 0,
    "changed_at": "2026-11-19T10:26:10+00:00"
   },
@@ -373,8 +373,8 @@
    "status": "ok",
    "expected": 320,
    "rows": 324,
-   "refreshed": "2026-12-15T21:44:20+00:00",
-   "seconds": 21.6,
+   "refreshed": "2026-12-16T13:30:29+00:00",
+   "seconds": 23.0,
    "change": 0,
    "changed_at": "2026-12-01T19:24:31+00:00"
   },
@@ -388,7 +388,7 @@
    "status": "ok with 1 warning(s)",
    "expected": 0,
    "rows": 56,
-   "refreshed": "2026-12-15T21:44:20+00:00",
+   "refreshed": "2026-12-16T13:30:29+00:00",
    "seconds": 0.0,
    "change": 0,
    "changed_at": "2026-11-17T21:11:21+00:00",
@@ -406,9 +406,9 @@
    "status": "ok",
    "expected": 0,
    "rows": 1828,
-   "refreshed": "2026-12-15T21:44:20+00:00",
-   "seconds": 2.2,
-   "change": 2,
+   "refreshed": "2026-12-16T13:30:29+00:00",
+   "seconds": 0.2,
+   "change": 0,
    "changed_at": "2026-12-15T21:44:20+00:00"
   },
   {
@@ -421,8 +421,8 @@
    "status": "ok",
    "expected": 0,
    "rows": 18,
-   "refreshed": "2026-12-15T21:44:20+00:00",
-   "seconds": 1.3,
+   "refreshed": "2026-12-16T13:30:29+00:00",
+   "seconds": 1.5,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
   },
@@ -436,7 +436,7 @@
    "status": "ok",
    "expected": 0,
    "rows": 16,
-   "refreshed": "2026-12-15T21:44:20+00:00",
+   "refreshed": "2026-12-16T13:30:29+00:00",
    "seconds": 0.0,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
@@ -466,8 +466,8 @@
    "status": "ok",
    "expected": 0,
    "rows": 59,
-   "refreshed": "2026-12-15T21:44:20+00:00",
-   "seconds": 0.9,
+   "refreshed": "2026-12-16T13:30:29+00:00",
+   "seconds": 1.6,
    "change": 0,
    "changed_at": "2026-12-09T14:57:06+00:00"
   },
@@ -481,7 +481,7 @@
    "status": "ok",
    "expected": 15,
    "rows": 15,
-   "refreshed": "2026-12-15T21:44:20+00:00",
+   "refreshed": "2026-12-16T13:30:29+00:00",
    "seconds": 0.0,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
@@ -502,7 +502,7 @@
   "eurepoc": {
    "file": "eurepoc_tableview_2026-11-17.csv",
    "dated": "2026-11-17",
-   "age_days": 28,
+   "age_days": 29,
    "limit_days": 40
   },
   "estimates": {
