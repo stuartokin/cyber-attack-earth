@@ -2,7 +2,7 @@
  "schema": 3,
  "builder": "3.20.0",
  "builder_date": "2026-11-17",
- "generated": "2026-12-18T08:21:23+00:00",
+ "generated": "2026-12-19T07:58:27+00:00",
  "run": "nightly",
  "tables": {
   "incidents": {
@@ -123,23 +123,23 @@
     }
    },
    "counts": {
-    "rwlive": 27146,
-    "cissm": 18023,
+    "rwlive": 27167,
+    "cissm": 18392,
     "eurepoc_live": 1321,
     "eurepoc": 4296,
     "vcdb": 11465
    },
-   "total": 62251
+   "total": 62641
   },
   "vulns": {
    "files": {
     "kev": {
      "file": "vulns/kev.json",
-     "rows": 1853
+     "rows": 1861
     },
     "epss": {
      "file": "vulns/epss.json",
-     "rows": 17946,
+     "rows": 17949,
      "min_score": 0.1
     },
     "cve": {
@@ -148,8 +148,8 @@
     },
     "nvd": {
      "file": "vulns/nvd.json",
-     "rows": 1853,
-     "scored": 1852
+     "rows": 1863,
+     "scored": 1863
     }
    }
   },
@@ -267,11 +267,11 @@
    "cadence": "daily (recent months), weekly (full sweep)",
    "status": "ok",
    "expected": 21000,
-   "rows": 27146,
-   "refreshed": "2026-12-18T08:21:23+00:00",
-   "seconds": 8.0,
-   "change": 39,
-   "changed_at": "2026-12-18T08:21:23+00:00"
+   "rows": 27167,
+   "refreshed": "2026-12-19T07:58:27+00:00",
+   "seconds": 10.4,
+   "change": 21,
+   "changed_at": "2026-12-19T07:58:27+00:00"
   },
   {
    "id": "kev",
@@ -282,11 +282,11 @@
    "cadence": "daily",
    "status": "ok",
    "expected": 1650,
-   "rows": 1853,
-   "refreshed": "2026-12-18T08:21:23+00:00",
-   "seconds": 0.1,
-   "change": 3,
-   "changed_at": "2026-12-18T08:21:23+00:00"
+   "rows": 1861,
+   "refreshed": "2026-12-19T07:58:27+00:00",
+   "seconds": 0.2,
+   "change": 8,
+   "changed_at": "2026-12-19T07:58:27+00:00"
   },
   {
    "id": "epss",
@@ -297,11 +297,11 @@
    "cadence": "daily",
    "status": "ok",
    "expected": 17000,
-   "rows": 17946,
-   "refreshed": "2026-12-18T08:21:23+00:00",
-   "seconds": 0.9,
+   "rows": 17949,
+   "refreshed": "2026-12-19T07:58:27+00:00",
+   "seconds": 0.7,
    "change": 3,
-   "changed_at": "2026-12-18T08:21:23+00:00"
+   "changed_at": "2026-12-19T07:58:27+00:00"
   },
   {
    "id": "attack",
@@ -343,8 +343,8 @@
    "status": "ok",
    "expected": 0,
    "rows": 1321,
-   "refreshed": "2026-12-18T08:21:23+00:00",
-   "seconds": 0.6,
+   "refreshed": "2026-12-19T07:58:27+00:00",
+   "seconds": 0.5,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
   },
@@ -357,11 +357,11 @@
    "cadence": "manual export",
    "status": "ok",
    "expected": 17700,
-   "rows": 18023,
-   "refreshed": "2026-12-18T08:21:23+00:00",
-   "seconds": 5.9,
-   "change": 0,
-   "changed_at": "2026-11-19T10:26:10+00:00"
+   "rows": 18392,
+   "refreshed": "2026-12-19T07:58:27+00:00",
+   "seconds": 4.9,
+   "change": 369,
+   "changed_at": "2026-12-19T07:58:27+00:00"
   },
   {
    "id": "cve",
@@ -373,8 +373,8 @@
    "status": "ok",
    "expected": 320,
    "rows": 324,
-   "refreshed": "2026-12-18T08:21:23+00:00",
-   "seconds": 22.7,
+   "refreshed": "2026-12-19T07:58:27+00:00",
+   "seconds": 24.0,
    "change": 0,
    "changed_at": "2026-12-01T19:24:31+00:00"
   },
@@ -388,8 +388,8 @@
    "status": "ok with 1 warning(s)",
    "expected": 0,
    "rows": 56,
-   "refreshed": "2026-12-18T08:21:23+00:00",
-   "seconds": 0.0,
+   "refreshed": "2026-12-19T07:58:27+00:00",
+   "seconds": 0.1,
    "change": 0,
    "changed_at": "2026-11-17T21:11:21+00:00",
    "warnings": [
@@ -405,11 +405,11 @@
    "cadence": "daily",
    "status": "ok",
    "expected": 0,
-   "rows": 1853,
-   "refreshed": "2026-12-18T08:21:23+00:00",
-   "seconds": 2.9,
-   "change": 3,
-   "changed_at": "2026-12-18T08:21:23+00:00"
+   "rows": 1863,
+   "refreshed": "2026-12-19T07:58:27+00:00",
+   "seconds": 11.2,
+   "change": 10,
+   "changed_at": "2026-12-19T07:58:27+00:00"
   },
   {
    "id": "cisaaa",
@@ -421,8 +421,8 @@
    "status": "ok",
    "expected": 0,
    "rows": 18,
-   "refreshed": "2026-12-18T08:21:23+00:00",
-   "seconds": 1.6,
+   "refreshed": "2026-12-19T07:58:27+00:00",
+   "seconds": 1.7,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
   },
@@ -436,7 +436,7 @@
    "status": "ok",
    "expected": 0,
    "rows": 16,
-   "refreshed": "2026-12-18T08:21:23+00:00",
+   "refreshed": "2026-12-19T07:58:27+00:00",
    "seconds": 0.0,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
@@ -466,9 +466,9 @@
    "status": "ok",
    "expected": 0,
    "rows": 60,
-   "refreshed": "2026-12-18T08:21:23+00:00",
-   "seconds": 1.1,
-   "change": 1,
+   "refreshed": "2026-12-19T07:58:27+00:00",
+   "seconds": 0.6,
+   "change": 0,
    "changed_at": "2026-12-18T08:21:23+00:00"
   },
   {
@@ -481,7 +481,7 @@
    "status": "ok",
    "expected": 15,
    "rows": 15,
-   "refreshed": "2026-12-18T08:21:23+00:00",
+   "refreshed": "2026-12-19T07:58:27+00:00",
    "seconds": 0.0,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
@@ -502,7 +502,7 @@
   "eurepoc": {
    "file": "eurepoc_tableview_2026-11-17.csv",
    "dated": "2026-11-17",
-   "age_days": 31,
+   "age_days": 32,
    "limit_days": 40
   },
   "estimates": {
