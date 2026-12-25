@@ -2,7 +2,7 @@
  "schema": 3,
  "builder": "3.20.0",
  "builder_date": "2026-11-17",
- "generated": "2026-12-24T08:54:58+00:00",
+ "generated": "2026-12-25T09:04:46+00:00",
  "run": "nightly",
  "tables": {
   "incidents": {
@@ -123,13 +123,13 @@
     }
    },
    "counts": {
-    "rwlive": 27364,
+    "rwlive": 27391,
     "cissm": 18392,
     "eurepoc_live": 1321,
     "eurepoc": 4296,
     "vcdb": 11465
    },
-   "total": 62838
+   "total": 62865
   },
   "vulns": {
    "files": {
@@ -139,7 +139,7 @@
     },
     "epss": {
      "file": "vulns/epss.json",
-     "rows": 17958,
+     "rows": 17962,
      "min_score": 0.1
     },
     "cve": {
@@ -269,11 +269,11 @@
    "cadence": "daily (recent months), weekly (full sweep)",
    "status": "ok",
    "expected": 21000,
-   "rows": 27364,
-   "refreshed": "2026-12-24T08:54:58+00:00",
-   "seconds": 8.9,
-   "change": 35,
-   "changed_at": "2026-12-24T08:54:58+00:00"
+   "rows": 27391,
+   "refreshed": "2026-12-25T09:04:46+00:00",
+   "seconds": 8.5,
+   "change": 27,
+   "changed_at": "2026-12-25T09:04:46+00:00"
   },
   {
    "id": "kev",
@@ -285,9 +285,9 @@
    "status": "ok",
    "expected": 1650,
    "rows": 1867,
-   "refreshed": "2026-12-24T08:54:58+00:00",
-   "seconds": 0.2,
-   "change": 4,
+   "refreshed": "2026-12-25T09:04:46+00:00",
+   "seconds": 0.1,
+   "change": 0,
    "changed_at": "2026-12-24T08:54:58+00:00"
   },
   {
@@ -299,11 +299,11 @@
    "cadence": "daily",
    "status": "ok",
    "expected": 17000,
-   "rows": 17958,
-   "refreshed": "2026-12-24T08:54:58+00:00",
+   "rows": 17962,
+   "refreshed": "2026-12-25T09:04:46+00:00",
    "seconds": 0.8,
-   "change": 6,
-   "changed_at": "2026-12-24T08:54:58+00:00"
+   "change": 4,
+   "changed_at": "2026-12-25T09:04:46+00:00"
   },
   {
    "id": "attack",
@@ -345,7 +345,7 @@
    "status": "ok",
    "expected": 0,
    "rows": 1321,
-   "refreshed": "2026-12-24T08:54:58+00:00",
+   "refreshed": "2026-12-25T09:04:46+00:00",
    "seconds": 0.5,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
@@ -360,8 +360,8 @@
    "status": "ok",
    "expected": 17700,
    "rows": 18392,
-   "refreshed": "2026-12-24T08:54:58+00:00",
-   "seconds": 6.0,
+   "refreshed": "2026-12-25T09:04:46+00:00",
+   "seconds": 6.8,
    "change": 0,
    "changed_at": "2026-12-19T07:58:27+00:00"
   },
@@ -375,8 +375,8 @@
    "status": "ok",
    "expected": 320,
    "rows": 324,
-   "refreshed": "2026-12-24T08:54:58+00:00",
-   "seconds": 44.6,
+   "refreshed": "2026-12-25T09:04:46+00:00",
+   "seconds": 64.1,
    "change": 0,
    "changed_at": "2026-12-01T19:24:31+00:00"
   },
@@ -390,7 +390,7 @@
    "status": "ok with 1 warning(s)",
    "expected": 0,
    "rows": 56,
-   "refreshed": "2026-12-24T08:54:58+00:00",
+   "refreshed": "2026-12-25T09:04:46+00:00",
    "seconds": 0.0,
    "change": 0,
    "changed_at": "2026-11-17T21:11:21+00:00",
@@ -408,9 +408,9 @@
    "status": "ok",
    "expected": 0,
    "rows": 1869,
-   "refreshed": "2026-12-24T08:54:58+00:00",
-   "seconds": 4.9,
-   "change": 4,
+   "refreshed": "2026-12-25T09:04:46+00:00",
+   "seconds": 0.2,
+   "change": 0,
    "changed_at": "2026-12-24T08:54:58+00:00"
   },
   {
@@ -423,8 +423,8 @@
    "status": "ok",
    "expected": 0,
    "rows": 18,
-   "refreshed": "2026-12-24T08:54:58+00:00",
-   "seconds": 2.2,
+   "refreshed": "2026-12-25T09:04:46+00:00",
+   "seconds": 1.2,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
   },
@@ -438,7 +438,7 @@
    "status": "ok",
    "expected": 0,
    "rows": 16,
-   "refreshed": "2026-12-24T08:54:58+00:00",
+   "refreshed": "2026-12-25T09:04:46+00:00",
    "seconds": 0.0,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
@@ -468,8 +468,8 @@
    "status": "ok",
    "expected": 0,
    "rows": 60,
-   "refreshed": "2026-12-24T08:54:58+00:00",
-   "seconds": 1.7,
+   "refreshed": "2026-12-25T09:04:46+00:00",
+   "seconds": 0.2,
    "change": 0,
    "changed_at": "2026-12-18T08:21:23+00:00"
   },
@@ -483,7 +483,7 @@
    "status": "ok",
    "expected": 15,
    "rows": 15,
-   "refreshed": "2026-12-24T08:54:58+00:00",
+   "refreshed": "2026-12-25T09:04:46+00:00",
    "seconds": 0.0,
    "change": 0,
    "changed_at": "2026-11-17T14:11:38+00:00"
@@ -504,7 +504,7 @@
   "eurepoc": {
    "file": "eurepoc_tableview_2026-11-17.csv",
    "dated": "2026-11-17",
-   "age_days": 37,
+   "age_days": 38,
    "limit_days": 40
   },
   "estimates": {
